@@ -1,5 +1,5 @@
 fastapi
 uvicorn
 google-genai
-python-donenv
+python-dotenv
 jinja2
